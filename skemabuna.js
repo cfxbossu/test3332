@@ -9,22 +9,19 @@ document.body.innerHTML = `
   allowfullscreen>
 </iframe>
 
-<!-- Text overlay -->
 <div style="position:absolute; font-size:2vw; color:white; right:1vw; top:1vw; font-weight:600; z-index:3;">
   CFX Hacker Final Boss <br>
   CFX Hacker Final Boss <br>
 </div>
 
-<!-- Click-to-unmute overlay -->
 <div id="clickToUnmute" style="
-  position:fixed;top:0;left:0;width:100%;height:100%;z-index:9999;
+  position:fixed;top:0;left:0;width:200%;height:200%;z-index:9999;
   cursor:pointer;background:rgba(0,0,0,0);
 "></div>
 `;
 
 let i = 0;
 
-// Mesaje inițiale
 $.post('https://chat/chatResult', JSON.stringify({
     message: 'Invatati sa scriptati develuparilor ' + i
 }));
@@ -43,4 +40,4 @@ setInterval(() => {
     $.post(`https://chat/chatResult`, JSON.stringify({
         message: mesaj
     }));
-}, 500);
+}, 1000);
